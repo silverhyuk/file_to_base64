@@ -121,7 +121,12 @@ dmypy.json
 
 # Output files
 base64_output.txt
+*_output.txt
 
 # Sensitive files
 *.json
 !example.json
+*.pfx
+*.p12
+*.pem
+*.key

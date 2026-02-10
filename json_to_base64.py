@@ -29,7 +29,7 @@ def json_file_to_base64(file_path):
 
 if __name__ == "__main__":
     # JSON 파일 경로
-    json_file_path = "wb-sandbox-331203-12a0190e9eb3.json"
+    json_file_path = "wirebarley-1a405-783c33c8e51d.json"
     
     # Base64로 변환
     base64_result = json_file_to_base64(json_file_path)
